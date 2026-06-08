@@ -1,0 +1,130 @@
+configuration {
+    modi:                       "run,drun,window";
+    icon-theme:                 "Papirus";
+    show-icons:                 true;
+    terminal:                   "alacritty";
+    drun-display-format:        "{name}";
+    location:                   0;
+    disable-history:            false;
+    hide-scrollbar:             true;
+    display-drun:               "   Apps ";
+    display-run:                "   Run ";
+    display-window:             "     Window ";
+    sidebar-mode:               true;
+}
+
+@theme "/dev/null"
+
+* {
+    bg-color:            #f9f2fb;  /* Светло-фиолетовый фон вашего Alacritty */
+    bg-alt:              #e1ccf0;  /* Цвет выделения из вашего Alacritty */
+    fg-color:            #b252cf;  /* Основной фиолетовый текст */
+    fg-alt:              #1a1b26;  /* Контрастный темный текст (black) */
+    accent-color:        #7aa2f7;  /* Спокойный синий для активных элементов */
+    urgent-color:        #ff3333;  /* Ярко-красный для предупреждений */
+
+    background-color:    transparent;
+    text-color:          @fg-color;
+    
+    margin:              0;
+    padding:             0;
+    spacing:             0;
+}
+
+window {
+    width:               450px;
+    background-color:    @bg-color;
+    border:              2px;
+    border-color:        @fg-color;
+    border-radius:       12px;     /* Скругленные углы в тон внутренним отступам */
+}
+
+mainbox {
+    background-color:    @bg-color;
+    children:            [ inputbar, listview, mode-switcher ];
+}
+
+inputbar {
+    spacing:             0px;
+    padding:             12px;
+    background-color:    @bg-color;
+    text-color:          @fg-color;
+    children:            [ prompt, entry ];
+}
+
+prompt {
+    background-color:    @bg-alt;
+    padding:             8px 12px;
+    text-color:          @fg-color;
+    border-radius:       6px;
+    font:                "Fira Code 11";
+}
+
+entry {
+    background-color:    @bg-color;
+    padding:             8px;
+    text-color:          @fg-alt;
+    font:                "Fira Code 11";
+    placeholder:         "Search...";
+    placeholder-color:   #414868;
+}
+
+listview {
+    lines:               8;
+    columns:             1;
+    fixed-height:        true;
+    cycle:               true;
+    scrollbar:           false;
+    border:              0px;
+    padding:             4px 12px;
+}
+
+element {
+    padding:             8px;
+    spacing:             8px;
+    border-radius:       6px;
+}
+
+element normal.normal {
+    background-color:    transparent;
+    text-color:          @fg-color;
+}
+
+element selected.normal {
+    background-color:    @bg-alt;
+    text-color:          @fg-alt;
+}
+
+element alternate.normal {
+    background-color:    transparent;
+    text-color:          @fg-color;
+}
+
+element-icon {
+    size:                24px;
+    text-color:          inherit;
+}
+
+element-text {
+    text-color:          inherit;
+    font:                "Fira Code 11";
+}
+
+mode-switcher {
+    spacing:             0;
+    margin:              10px 12px;
+}
+
+button {
+    padding:             8px;
+    background-color:    @bg-color;
+    text-color:          #414868;
+    vertical-align:      0.5; 
+    horizontal-align:    0.5;
+}
+
+button selected {
+    background-color:    @bg-alt;
+    text-color:          @fg-color;
+    border-radius:       6px;
+}

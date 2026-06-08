@@ -1,0 +1,41 @@
+[window]
+decorations = "None"
+# Внутренние отступы (чтобы текст не прижимался к краям экрана)
+padding = { x = 12, y = 12 }
+
+[font]
+size = 13.0
+normal = { family = "Fira Code", style = "Regular" }
+
+# Настройки внешнего вида курсора (вертикальная черта)
+[cursor]
+style = "Beam"
+
+[colors.primary]
+background = "#f9f2fb" # Абсолютно чёрный фон
+foreground = "#b252cf"  # Основной фиолетовый текст (как логотип Fastfetch)
+
+# Настройка цветов при выделении мышкой
+[colors.selection]
+text = "CellForeground"
+background = "#e1ccf0"
+
+[colors.normal]
+black = "#1a1b26"
+red = "#ff3333"        # Ярко-красный
+green = "#9ece6a"      # Нежная мята
+yellow = "#e0af68"     # Приглушенный песочный
+blue = "#7aa2f7"       # Спокойный синий
+magenta = "#bb9af7"    # Нежный сиреневый
+cyan = "#7dcfff"       # Мягкий голубой
+white = "#000000"      # Матовый белый
+
+[colors.bright]
+black = "#414868"
+red = "#ff5555"
+green = "#b9f27c"
+yellow = "#ffc777"
+blue = "#7da6ff"
+magenta = "#c0caf5"
+cyan = "#0db9d7"
+white = "#000000"
